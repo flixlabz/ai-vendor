@@ -78,7 +78,7 @@ export default function Home() {
               <Building2 className="w-5 h-5 text-white" />
             </div>
             <div>
-              <span className="text-lg font-black tracking-tight text-slate-900 block leading-tight">QuoteCapture</span>
+              <span className="text-lg font-black tracking-tight text-slate-900 block leading-tight">QuoteSense</span>
               <span className="text-[10px] font-black uppercase tracking-[0.2em] text-blue-500">Enterprise</span>
             </div>
           </div>
